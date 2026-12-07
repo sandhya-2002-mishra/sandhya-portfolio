@@ -677,3 +677,54 @@ textarea {
 .ta{min-height:160px;resize:vertical;display:block}
 .cform .ct-s{margin-top:24px}
 .notice{border-left:2px solid var(--primary);padding-left:16px;font-size:14px;line-height:24px}
+
+
+
+
+/* On-Page SEO Service Styling */
+.seo-content {
+    max-width: 520px;
+}
+
+.seo-content p {
+    margin-bottom: 16px;
+}
+
+.seo-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.seo-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: inherit;
+    opacity: 0.8;
+}
+
+.seo-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+    .seo-list {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .seo-content {
+        max-width: 100%;
+    }
+}
+
