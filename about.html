@@ -1,242 +1,91 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>About &amp; Experience — Sandhya Mishra</title>
-        <meta
-            name="description"
-            content="Meet Sandhya Mishra, an experienced web designer and WordPress developer at Neel Networks."
-        />
-        <meta property="og:title" content="About &amp; Experience — Sandhya Mishra" />
-        <meta
-            property="og:description"
-            content="Meet Sandhya Mishra, an experienced web designer and WordPress developer at Neel Networks."
-        />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-            rel="stylesheet"
-        />
-        <link rel="icon" href="favicon.ico" />
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <header class="site-header">
-            <div class="page-width header-in">
-                <a href="index.html" class="wordmark" aria-label="Sandhya Mishra home"
-                    >Sandhya Mishra<span class="wordmark-dot">.</span></a
-                >
-                <nav aria-label="Main navigation" class="main-nav">
-                    <a href="index.html" class="nav-link">Home</a
-                    ><a href="about.html" class="nav-link" data-status="active">About</a
-                    ><a href="skills.html" class="nav-link">Skills</a
-                    ><a href="projects.html" class="nav-link">Projects</a
-                    ><a href="services.html" class="nav-link">Services</a
-                    ><a href="contact.html" class="nav-link">Contact</a>
-                </nav>
-                <a href="contact.html" class="btn btn-ink btn-portfolio desk-only"
-                    >Let's Talk
-                    <svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="M7 7h10v10" />
-                        <path d="M7 17 17 7" /></svg
-                ></a>
-                <button
-                    class="btn btn-quiet btn-icon mob-only"
-                    id="menuBtn"
-                    aria-label="Open menu"
-                    aria-expanded="false"
-                >
-                    <svg
-                        class="ic i-menu"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <line x1="4" x2="20" y1="12" y2="12" />
-                        <line x1="4" x2="20" y1="6" y2="6" />
-                        <line x1="4" x2="20" y1="18" y2="18" /></svg
-                    ><svg
-                        class="ic i-x"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="M18 6 6 18" />
-                        <path d="m6 6 12 12" />
-                    </svg>
-                </button>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About — Sandhya Mishra</title>
+    <meta name="description" content="About Sandhya Mishra, a web designer and WordPress developer at Neel Networks.">
+    <meta property="og:title" content="About — Sandhya Mishra">
+    <meta property="og:description" content="About Sandhya Mishra, a web designer and WordPress developer at Neel Networks.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hd">
+      <div class="wrap hd-in">
+        <a class="logo" href="index.html" aria-label="Sandhya Mishra, home"><span class="mark">SM</span>Sandhya Mishra</a>
+        <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="skills.html">Skills</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+        <a class="btn btn-blue hd-cta" href="contact.html">Hire me <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg></a>
+        <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobNav"><span></span><span></span></button>
+      </div>
+      <nav class="mob" id="mobNav" aria-label="Mobile" hidden><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="skills.html">Skills</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="contact.html" class="btn btn-blue">Hire me <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg></a></nav>
+    </header>
+    <main id="main">
+      <section class="wrap ph">
+        <p class="kicker">About</p>
+        <h1>A designer's eye, a developer's habits.</h1>
+        <p class="lead">Eight years of turning client ideas into websites that are easy to use and easy to manage.</p>
+      </section>
+      <section class="wrap two abt-g">
+        <aside class="fact"><b>8+</b><span>years of experience</span>
+          <hr>
+          <p>Web Designer &amp; WordPress Developer</p>
+          <ul class="chips">
+            <li>Website design</li>
+            <li>WordPress</li>
+            <li>On-page SEO</li>
+          </ul>
+        </aside>
+        <div class="prose">
+          <p>I'm a web designer with over 8 years of experience building responsive, user-friendly and visually clean websites.</p>
+          <p>I specialize in WordPress, Elementor, WooCommerce and custom HTML &amp; CSS. I enjoy turning an idea into something people can actually use, with a strong focus on clarity, usability and performance.</p>
+          <p>I also have hands-on On-Page SEO experience. In my previous role I optimized page titles, meta descriptions, heading structures, image alt tags, URLs and internal links before sites were delivered to clients.</p>
+          <p>A great website isn't only about appearance. It should work well for everyone who visits it.</p>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap">
+          <h2>Experience</h2>
+          <div class="tl">
+            <div class="tl-d"><span class="pill">Present</span><b>Neel Networks</b></div>
+            <div>
+              <h3>Web Designer / WordPress Developer</h3>
+              <p>Design and develop professional websites with WordPress, Elementor, WooCommerce, HTML and CSS. Build responsive layouts, customize themes, implement functionality and maintain live sites.</p>
             </div>
-            <nav aria-label="Mobile navigation" class="mob-nav" id="mobNav" hidden>
-                <a href="index.html" class="mob-link">Home</a><a href="about.html" class="mob-link">About</a
-                ><a href="skills.html" class="mob-link">Skills</a><a href="projects.html" class="mob-link">Projects</a
-                ><a href="services.html" class="mob-link">Services</a
-                ><a href="contact.html" class="mob-link">Contact</a>
-            </nav>
-        </header>
-        <main>
-            <div class="page-intro page-width reveal">
-                <p class="eyebrow">The person behind the pixels</p>
-                <h1 class="page-title">A Little About Me.</h1>
-                <p class="intro-desc">
-                    A designer&#x27;s eye. A developer&#x27;s mindset. Eight years of bringing the two together.
-                </p>
-            </div>
-            <section class="page-width about2">
-                
-<div class="lime-box">
-    <span class="lime-label">EXPERIENCE</span>
-    <span class="lime-n">8+</span>
-    <p class="lime-1">Years of Experience</p>
-
-    <div class="lime-divider"></div>
-
-    <p class="lime-2">
-        Web Designer & WordPress Developer
-    </p>
-
-    <div class="lime-tags">
-        <span>Website Design</span>
-        <span>WordPress</span>
-        <span>On-Page SEO</span>
-    </div>
-</div>
-
-                <div class="prose">
-                    <p>
-                        I'm a passionate Web Designer with over 8 years of experience in designing and developing
-                        responsive, user-friendly and visually appealing websites.
-                    </p>
-                    <p>
-                        I specialize in WordPress, Elementor, WooCommerce and custom HTML &amp; CSS development. I enjoy
-                        transforming ideas into functional digital experiences with a strong focus on clean design,
-                        usability and performance.
-                    </p>
-                    <p>Along with website design and development, I also have hands-on experience in implementing On-Page SEO practices. In my previous role, I optimized website pages with SEO-friendly titles, meta descriptions, heading structures, image alt tags, URLs and internal linking to ensure websites were properly optimized before final delivery to clients.</p>
-                    <p>
-                        Currently, I'm working at Neel Networks, where I contribute to website design, development,
-                        customization and various digital projects.
-                    </p>
-                    <p class="fg">
-                        I believe a great website is not just about appearance — it's about creating an experience that
-                        works beautifully for everyone.
-                    </p>
-                </div>
-            </section>
-            <section class="bg-surface">
-                <div class="page-width section">
-                    <p class="eyebrow mb-5">Professional journey</p>
-                    <h2 class="section-heading mb-10">Experience.</h2>
-                    <div class="exp-grid">
-                        <div>
-                            <span class="pill">Present</span>
-                            <p class="exp-co">Neel Networks</p>
-                        </div>
-                        <div>
-                            <h3 class="exp-role">Web Designer / WordPress Developer</h3>
-                            <p class="exp-desc">
-                                Working on professional website design and development projects using WordPress,
-                                Elementor, WooCommerce, HTML and CSS. Responsible for creating responsive layouts,
-                                customizing themes, implementing functionality and maintaining websites.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="cta-band">
-                <div class="page-width band-in">
-                    <div>
-                        <p class="eyebrow mb-5">Let's create something great</p>
-                        <h2 class="section-heading">
-                            Have a project in mind?<br />Let's make it happen<span class="text-primary">.</span>
-                        </h2>
-                    </div>
-                    <a href="contact.html" class="btn btn-lime btn-portfolio"
-                        >Let's Talk
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M7 7h10v10" />
-                            <path d="M7 17 17 7" /></svg
-                    ></a>
-                </div>
-            </section>
-        </main>
-        <footer class="footer page-width">
-            <div class="foot-row">
-                <div>
-                    <a href="index.html" class="wordmark">Sandhya Mishra<span class="text-primary">.</span></a>
-                    <p class="foot-sub">Web Designer &amp; WordPress Developer</p>
-                </div>
-                <nav aria-label="Footer navigation" class="foot-nav">
-                    <a href="about.html" class="foot-link">About</a><a href="skills.html" class="foot-link">Skills</a
-                    ><a href="projects.html" class="foot-link">Projects</a
-                    ><a href="services.html" class="foot-link">Services</a
-                    ><a href="contact.html" class="foot-link">Contact</a>
-                </nav>
-                <button class="btn btn-circle btn-icon" id="toTop" aria-label="Back to top" title="Back to top">
-                    <svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="m5 12 7-7 7 7" />
-                        <path d="M12 19V5" />
-                    </svg>
-                </button>
-            </div>
-            <div class="foot-bot">
-                <span>© <span id="yr">2026</span> Sandhya Mishra. All rights reserved.</span
-                ><span>Designed with intention. Built with care.</span>
-            </div>
-        </footer>
-        <script src="script.js"></script>
-    </body>
+          </div>
+        </div>
+      </section>
+      <section class="cta">
+        <div class="wrap cta-in">
+          <h2>Looking for a Skilled Web Designer & WordPress Developer?</h2>
+          <p>With 8+ years of experience in web design, WordPress development, e-commerce and On-Page SEO, I'm ready to bring my skills and experience to a new team.</p><a class="btn btn-coral" href="contact.html">Download My Resume <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+        </div>
+      </section>
+    </main>
+    <footer class="ft">
+      <div class="wrap ft-in">
+        <div><a class="logo" href="index.html"><span class="mark">SM</span>Sandhya Mishra</a>
+          <p>Web Designer &amp; WordPress Developer · 8+ years</p>
+        </div>
+        <nav class="ft-nav" aria-label="Footer"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="skills.html">Skills</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+        <button class="totop" id="toTop" aria-label="Back to top">↑</button>
+      </div>
+      <div class="wrap ft-bot"><span>© <span id="yr">2026</span> Sandhya Mishra</span><span>Portfolio 2.0</span></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>
