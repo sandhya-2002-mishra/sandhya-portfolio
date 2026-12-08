@@ -848,7 +848,7 @@ h3 {
   margin-top: 1.8rem
 }
 
-.form {
+ .form {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--r);
@@ -873,7 +873,8 @@ h3 {
 }
 
 .form input,
-.form textarea {
+.form textarea,
+.form select {
   padding: .8rem 1rem;
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -888,7 +889,8 @@ h3 {
 }
 
 .form input:focus,
-.form textarea:focus {
+.form textarea:focus,
+.form select:focus {
   outline: 2px solid var(--blue);
   border-color: transparent
 }

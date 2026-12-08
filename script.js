@@ -17,6 +17,40 @@ if(fb.length){
   fb.forEach(function(b){b.addEventListener("click",function(){cat=b.dataset.cat;fb.forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});run();});});
   q.addEventListener("input",run);
 }
-// Contact form (not connected yet)
-var f=document.getElementById("cform");
-if(f){f.addEventListener("submit",function(e){e.preventDefault();var n=document.getElementById("notice");n.textContent="Your message has not been sent yet. Contact details are being added, so please check back soon.";n.hidden=false;});}
+
+// WhatsApp Contact Form Integration
+
+var f = document.getElementById("cform");
+
+if (f) {
+  f.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    if (!f.reportValidity()) return;
+
+    var name = f.elements["name"].value.trim();
+    var email = f.elements["email"].value.trim();
+    var company = f.elements["company"].value.trim();
+    var requirement = f.elements["requirement"].value;
+    var message = f.elements["message"].value.trim();
+
+    // Replace with your WhatsApp number
+    // Country code + number, without + or spaces
+    var phone = "917972831810";
+
+    var whatsappMessage =
+      "NEW PORTFOLIO ENQUIRY\n\n" +
+      "Name: " + name + "\n" +
+      "Email: " + email + "\n" +
+      "Company: " + (company || "Not provided") + "\n" +
+      "Requirement: " + requirement + "\n\n" +
+      "Message:\n" + message;
+
+    var whatsappURL =
+      "https://wa.me/" + phone +
+      "?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+  });
+}
+
