@@ -1,1047 +1,262 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Web Designer &amp; WordPress Developer — Sandhya Mishra</title>
-        <meta
-            name="description"
-            content="Sandhya Mishra creates modern, responsive websites with 8+ years of WordPress, Elementor, and custom web design experience."
-        />
-        <meta property="og:title" content="Web Designer &amp; WordPress Developer — Sandhya Mishra" />
-        <meta
-            property="og:description"
-            content="Sandhya Mishra creates modern, responsive websites with 8+ years of WordPress, Elementor, and custom web design experience."
-        />
-        <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-            rel="stylesheet"
-        />
-        <link rel="icon" href="favicon.ico" />
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <header class="site-header">
-            <div class="page-width header-in">
-                <a href="index.html" class="wordmark" aria-label="Sandhya Mishra home"
-                    >Sandhya Mishra<span class="wordmark-dot">.</span></a
-                >
-                <nav aria-label="Main navigation" class="main-nav">
-                    <a href="index.html" class="nav-link" data-status="active">Home</a
-                    ><a href="about.html" class="nav-link">About</a><a href="skills.html" class="nav-link">Skills</a
-                    ><a href="projects.html" class="nav-link">Projects</a
-                    ><a href="services.html" class="nav-link">Services</a
-                    ><a href="contact.html" class="nav-link">Contact</a>
-                </nav>
-                <a href="contact.html" class="btn btn-ink btn-portfolio desk-only"
-                    >Let's Talk
-                    <svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="M7 7h10v10" />
-                        <path d="M7 17 17 7" /></svg
-                ></a>
-                <button
-                    class="btn btn-quiet btn-icon mob-only"
-                    id="menuBtn"
-                    aria-label="Open menu"
-                    aria-expanded="false"
-                >
-                    <svg
-                        class="ic i-menu"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <line x1="4" x2="20" y1="12" y2="12" />
-                        <line x1="4" x2="20" y1="6" y2="6" />
-                        <line x1="4" x2="20" y1="18" y2="18" /></svg
-                    ><svg
-                        class="ic i-x"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="M18 6 6 18" />
-                        <path d="m6 6 12 12" />
-                    </svg>
-                </button>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sandhya Mishra — Web Designer & WordPress Developer</title>
+    <meta name="description" content="Web designer and WordPress developer with 8+ years of experience building responsive business, e-commerce and healthcare websites.">
+    <meta property="og:title" content="Sandhya Mishra — Web Designer & WordPress Developer">
+    <meta property="og:description" content="Web designer and WordPress developer with 8+ years of experience building responsive business, e-commerce and healthcare websites.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+   <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hd">
+      <div class="wrap hd-in">
+        <a class="logo" href="index.html" aria-label="Sandhya Mishra, home"><span class="mark">SM</span>Sandhya Mishra</a>
+        <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+        <a class="btn btn-blue hd-cta" href="contact.html">Hire me <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg></a>
+        <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobNav"><span></span><span></span></button>
+      </div>
+      <nav class="mob" id="mobNav" aria-label="Mobile" hidden><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="contact.html" class="btn btn-blue">Hire me <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg></a></nav>
+    </header>
+    <main id="main">
+      <section class="wrap hero">
+        <div class="hero-l">
+          <p class="status"><span class="dot"></span>Open to New Career Opportunities</p>
+          <h1>Websites that look sharp, load fast and get out of the client's way.</h1>
+          <p class="lead">I'm Sandhya Mishra, a web designer and WordPress developer. For 8+ years I've built business, e-commerce, education and healthcare sites with WordPress, Elementor, WooCommerce and hand-written HTML &amp; CSS.</p>
+          <div class="acts"><a class="btn btn-blue" href="projects.html">See 30 live projects <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg></a><a class="btn btn-line" href="contact.html">Get in touch</a></div>
+        </div>
+        <div class="hero-r">
+          <div class="bf bf-hero">
+            <div class="bf-bar"><i></i><i></i><i></i><span>Live work, built by me</span></div>
+            <div class="bf-shot slides" id="slides">
+              <figure class="slide on"><img src="../new/img/kenilfintech.webp" alt="Kenil Fintech website" fetchpriority="high">
+                <figcaption>Kenil Fintech</figcaption>
+              </figure>
+              <figure class="slide"><img src="../new/img/pivotmgmt.webp" alt="Pivot Management website">
+                <figcaption>Pivot Management</figcaption>
+              </figure>
+              <figure class="slide"><img src="../new/img/kraisolutions.webp" alt="Krai Solutions website">
+                <figcaption>Krai Solutions</figcaption>
+              </figure>
             </div>
-            <nav aria-label="Mobile navigation" class="mob-nav" id="mobNav" hidden>
-                <a href="index.html" class="mob-link">Home</a><a href="about.html" class="mob-link">About</a
-                ><a href="skills.html" class="mob-link">Skills</a><a href="projects.html" class="mob-link">Projects</a
-                ><a href="services.html" class="mob-link">Services</a
-                ><a href="contact.html" class="mob-link">Contact</a>
-            </nav>
-        </header>
-        <main>
-            <section class="page-width hero-grid reveal">
+          </div>
+        </div>
+      </section>
+      <section class="wrap stats">
+        <div><b>8+</b><span>years designing and building websites</span></div>
+        <div><b>30</b><span>live sites across 6 industries</span></div>
+        <div><b>4</b><span>core tools: WordPress, Elementor, WooCommerce, HTML/CSS</span></div>
+        <div><b>SEO</b><span>on-page setup done before every handover</span></div>
+      </section>
+      <section class="wrap sec">
+        <div class="sec-h">
+          <div>
+            <h2>Recent work</h2>
+            <p>Real sites for real clients. Hover a screenshot to scroll the page.</p>
+          </div><a class="btn btn-line btn-sm" href="projects.html">All projects <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+        </div>
+        <div class="grid">
+          <article class="work" data-cat="Corporate" data-q="kenil fintech kenilfintech.com"><a href="https://www.kenilfintech.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Kenil Fintech (new tab)">
+              <div class="bf">
+                <div class="bf-bar"><i></i><i></i><i></i><span>kenilfintech.com</span></div>
+                <div class="bf-shot"><img src="../new/img/kenilfintech.webp" alt="Kenil Fintech website screenshot" loading="lazy"></div>
+              </div>
+              <div class="work-t">
                 <div>
-                    <p class="eyebrow">Web Designer &amp; WordPress Developer</p>
-                    <h1 class="hero-title">
-                        Designing Digital<br class="lg-br" />
-                        Experiences That<br class="lg-br" />
-                        Make an <span class="highlight">Impact.</span>
-                    </h1>
-                    <p class="hero-p">
-                        Hi, I'm <strong>Sandhya Mishra</strong> — a Web Designer with 8+ years of experience creating
-                        modern, responsive and user-friendly websites using WordPress, Elementor and custom HTML &amp;
-                        CSS.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="projects.html" class="btn btn-ink btn-portfolio"
-                            >View My Work
-                            <svg
-                                class="ic"
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="16"
-                                height="16"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="2"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                                aria-hidden="true"
-                            >
-                                <path d="M7 7h10v10" />
-                                <path d="M7 17 17 7" /></svg></a
-                        ><a href="contact.html" class="btn btn-quiet btn-portfolio"
-                            >Let's Connect
-                            <svg
-                                class="ic"
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="16"
-                                height="16"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="2"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                                aria-hidden="true"
-                            >
-                                <path d="M7 7h10v10" />
-                                <path d="M7 17 17 7" /></svg
-                        ></a>
-                    </div>
-                    <p class="availability mt-7">Available for freelance projects &amp; new opportunities</p>
-                </div>
-                <div class="hero-art">
-                    <img
-                        src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/b83a611b-daf9-432c-a71d-88904cff190a/portfolio-sculpture.webp"
-                        alt="Original charcoal asterisk sculpture with a lime green sphere"
-                        width="1122"
-                        height="1402"
-                        fetchpriority="high"
-                    /><span class="hero-caption">Ideas. Design. Impact.</span>
-                    <div class="experience-stamp">
-                        <strong>8+</strong><span>YEARS OF<br />EXPERIENCE</span>
-                    </div>
-                </div>
-            </section>
-            <div class="page-width skill-strip">
-                <span class="strip-item"
-                    ><svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="19"
-                        height="19"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="m18 16 4-4-4-4" />
-                        <path d="m6 8-4 4 4 4" />
-                        <path d="m14.5 4-5 16" />
-                    </svg>
-                    HTML &amp; CSS</span
-                ><svg
-                    class="ic strip-star"
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="17"
-                    height="17"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                >
-                    <path d="M12 6v12" />
-                    <path d="M17.196 9 6.804 15" />
-                    <path d="m6.804 9 10.392 6" /></svg
-                ><span class="strip-item"><span class="w-circle">W</span> WordPress</span
-                ><svg
-                    class="ic strip-star"
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="17"
-                    height="17"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                >
-                    <path d="M12 6v12" />
-                    <path d="M17.196 9 6.804 15" />
-                    <path d="m6.804 9 10.392 6" /></svg
-                ><span class="strip-item"
-                    ><svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path
-                            d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"
-                        />
-                        <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
-                        <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
-                    </svg>
-                    Elementor</span
-                ><svg
-                    class="ic strip-star"
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="17"
-                    height="17"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                >
-                    <path d="M12 6v12" />
-                    <path d="M17.196 9 6.804 15" />
-                    <path d="m6.804 9 10.392 6" /></svg
-                ><span class="strip-item"
-                    ><svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="18"
-                        height="18"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
-                        <path d="M3 6h18" />
-                        <path d="M16 10a4 4 0 0 1-8 0" />
-                    </svg>
-                    WooCommerce</span
-                ><svg
-                    class="ic strip-star"
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="17"
-                    height="17"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                >
-                    <path d="M12 6v12" />
-                    <path d="M17.196 9 6.804 15" />
-                    <path d="m6.804 9 10.392 6" /></svg
-                ><span class="strip-item">
-			    <svg
-			        class="ic"
-			        xmlns="http://www.w3.org/2000/svg"
-			        width="19"
-			        height="19"
-			        viewBox="0 0 24 24"
-			        fill="none"
-			        stroke="currentColor"
-			        stroke-width="2"
-			        stroke-linecap="round"
-			        stroke-linejoin="round"
-			        aria-hidden="true"
-			    >
-			        <rect x="2" y="3" width="20" height="14" rx="2" />
-			        <path d="M8 21h8" />
-			        <path d="M12 17v4" />
-			    </svg>
-			    Responsive Design
-			</span>
-
-			<svg
-			    class="ic strip-star"
-			    xmlns="http://www.w3.org/2000/svg"
-			    width="17"
-			    height="17"
-			    viewBox="0 0 24 24"
-			    fill="none"
-			    stroke="currentColor"
-			    stroke-width="2"
-			    stroke-linecap="round"
-			    stroke-linejoin="round"
-			    aria-hidden="true"
-			>
-			    <path d="M12 6v12" />
-			    <path d="M17.196 9 6.804 15" />
-			    <path d="m6.804 9 10.392 6" />
-			</svg>
-
-			<span class="strip-item">
-			    <svg
-			        class="ic"
-			        xmlns="http://www.w3.org/2000/svg"
-			        width="19"
-			        height="19"
-			        viewBox="0 0 24 24"
-			        fill="none"
-			        stroke="currentColor"
-			        stroke-width="2"
-			        stroke-linecap="round"
-			        stroke-linejoin="round"
-			        aria-hidden="true"
-			    >
-			        <circle cx="11" cy="11" r="8" />
-			        <path d="m21 21-4.35-4.35" />
-			        <path d="m8 11 2 2 4-4" />
-			    </svg>
-			    On-Page SEO
-</span>
-            </div>
-            <section class="page-width section">
-                <div class="section-top">
-                    <div>
-                        <p class="eyebrow mb-4">Thoughtful design. Real possibilities.</p>
-                        <h2 class="section-heading">Selected Work<span class="text-primary">.</span></h2>
-                        <p class="sec-sub">A selection of websites I've designed and developed.</p>
-                    </div>
-                    <a href="projects.html" class="btn btn-quiet btn-sm shrink-0"
-                        >All projects
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M7 7h10v10" />
-                            <path d="M7 17 17 7" /></svg
-                    ></a>
-                </div>
-                <div class="website-grid">
-                    <article class="website-card" data-cat="Corporate Websites">
-                        <a
-                            href="https://www.kenilfintech.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="website-thumbnail"
-                            aria-label="Open Kenil Fintech website (new tab)"
-                            ><img
-                                src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/74daefb3-1e0e-4e2d-97dd-b1b5965f5cd7/kenilfintech.webp"
-                                alt="Kenil Fintech website screenshot"
-                                loading="lazy"
-                                width="720"
-                                height="480" /><span class="thumbnail-open"
-                                ><svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg></span
-                        ></a>
-                        <div class="website-card-details">
-                            <p class="card-cat">Corporate Websites</p>
-                            <h3 class="card-title">Kenil Fintech</h3>
-                            <p class="website-domain">kenilfintech.com</p>
-                            <a
-                                href="https://www.kenilfintech.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-link btn-sm card-link"
-                                aria-label="View Kenil Fintech project (new tab)"
-                                >View Project
-                                <svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg
-                            ></a>
-                        </div>
-                    </article>
-                    <article class="website-card" data-cat="Business Websites">
-                        <a
-                            href="https://www.aagamcompany.com"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="website-thumbnail"
-                            aria-label="Open Aagam Company website (new tab)"
-                            ><img
-                                src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/386d74bd-5dc5-4251-812f-f81ed91f03f0/aagamcompany.webp"
-                                alt="Aagam Company website screenshot"
-                                loading="lazy"
-                                width="720"
-                                height="480" /><span class="thumbnail-open"
-                                ><svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg></span
-                        ></a>
-                        <div class="website-card-details">
-                            <p class="card-cat">Business Websites</p>
-                            <h3 class="card-title">Aagam Company</h3>
-                            <p class="website-domain">aagamcompany.com</p>
-                            <a
-                                href="https://www.aagamcompany.com"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-link btn-sm card-link"
-                                aria-label="View Aagam Company project (new tab)"
-                                >View Project
-                                <svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg
-                            ></a>
-                        </div>
-                    </article>
-                    <article class="website-card" data-cat="Corporate Websites">
-                        <a
-                            href="https://www.pivotmgmt.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="website-thumbnail"
-                            aria-label="Open Pivot Management website (new tab)"
-                            ><img
-                                src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/37f938c1-81be-4e97-9d3d-84ef79789d58/pivotmgmt.webp"
-                                alt="Pivot Management website screenshot"
-                                loading="lazy"
-                                width="720"
-                                height="480" /><span class="thumbnail-open"
-                                ><svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg></span
-                        ></a>
-                        <div class="website-card-details">
-                            <p class="card-cat">Corporate Websites</p>
-                            <h3 class="card-title">Pivot Management</h3>
-                            <p class="website-domain">pivotmgmt.com</p>
-                            <a
-                                href="https://www.pivotmgmt.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-link btn-sm card-link"
-                                aria-label="View Pivot Management project (new tab)"
-                                >View Project
-                                <svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg
-                            ></a>
-                        </div>
-                    </article>
-                    <article class="website-card" data-cat="Corporate Websites">
-                        <a
-                            href="https://kraisolutions.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="website-thumbnail"
-                            aria-label="Open Krai Solutions website (new tab)"
-                            ><img
-                                src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/ca7e6235-000b-4c31-8b63-db239e2cb38b/kraisolutions.webp"
-                                alt="Krai Solutions website screenshot"
-                                loading="lazy"
-                                width="720"
-                                height="480" /><span class="thumbnail-open"
-                                ><svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg></span
-                        ></a>
-                        <div class="website-card-details">
-                            <p class="card-cat">Corporate Websites</p>
-                            <h3 class="card-title">Krai Solutions</h3>
-                            <p class="website-domain">kraisolutions.com</p>
-                            <a
-                                href="https://kraisolutions.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-link btn-sm card-link"
-                                aria-label="View Krai Solutions project (new tab)"
-                                >View Project
-                                <svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg
-                            ></a>
-                        </div>
-                    </article>
-                    <article class="website-card" data-cat="Corporate Websites">
-                        <a
-                            href="https://www.radtechtechnologies.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="website-thumbnail"
-                            aria-label="Open Radtech Technologies website (new tab)"
-                            ><img
-                                src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/225f9e26-cb88-43b4-9c1b-972ab0b8a709/radtech.webp"
-                                alt="Radtech Technologies website screenshot"
-                                loading="lazy"
-                                width="720"
-                                height="480" /><span class="thumbnail-open"
-                                ><svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg></span
-                        ></a>
-                        <div class="website-card-details">
-                            <p class="card-cat">Corporate Websites</p>
-                            <h3 class="card-title">Radtech Technologies</h3>
-                            <p class="website-domain">radtechtechnologies.com</p>
-                            <a
-                                href="https://www.radtechtechnologies.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-link btn-sm card-link"
-                                aria-label="View Radtech Technologies project (new tab)"
-                                >View Project
-                                <svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg
-                            ></a>
-                        </div>
-                    </article>
-                    <article class="website-card" data-cat="Educational Websites">
-                        <a
-                            href="https://www.aayaminstitute.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="website-thumbnail"
-                            aria-label="Open Aayam Institute website (new tab)"
-                            ><img
-                                src="https://bold-type-portfolio-studio.lovable.app/__l5e/assets-v1/1d565b05-3086-43c1-bfb8-a22f3ea25bd3/aayaminstitute.webp"
-                                alt="Aayam Institute website screenshot"
-                                loading="lazy"
-                                width="720"
-                                height="480" /><span class="thumbnail-open"
-                                ><svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="18"
-                                    height="18"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg></span
-                        ></a>
-                        <div class="website-card-details">
-                            <p class="card-cat">Educational Websites</p>
-                            <h3 class="card-title">Aayam Institute</h3>
-                            <p class="website-domain">aayaminstitute.com</p>
-                            <a
-                                href="https://www.aayaminstitute.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-link btn-sm card-link"
-                                aria-label="View Aayam Institute project (new tab)"
-                                >View Project
-                                <svg
-                                    class="ic"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M7 7h10v10" />
-                                    <path d="M7 17 17 7" /></svg
-                            ></a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-            <section class="bg-surface">
-                <div class="page-width section about-grid">
-                    <div>
-                        <p class="eyebrow mb-5">The person behind the pixels</p>
-                        <h2 class="section-heading">A little about me.</h2>
-                        <div class="big8">
-                            <span class="big8-n">8<span class="muted">+</span></span
-                            ><span class="big8-t">years of turning ideas<br />into digital experiences</span>
-                        </div>
-                    </div>
-                    <div>
-                        <p class="about-lead">
-                            I'm a passionate Web Designer who believes a great website should look beautiful — and work
-                            beautifully, too.
-                        </p>
-                        <p class="about-p">
-                            I specialize in WordPress, Elementor, WooCommerce and custom HTML &amp; CSS. Currently at
-                            Neel Networks, I bring a thoughtful approach to every project, with a focus on clean design,
-                            usability and performance.
-                        </p>
-                        <a href="about.html" class="btn btn-quiet btn-portfolio mt-5"
-                            >More about me
-                            <svg
-                                class="ic"
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="16"
-                                height="16"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="2"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                                aria-hidden="true"
-                            >
-                                <path d="M7 7h10v10" />
-                                <path d="M7 17 17 7" /></svg
-                        ></a>
-                    </div>
-                </div>
-            </section>
-            <section class="page-width section">
-                <div class="section-top">
-                    <div>
-                        <p class="eyebrow mb-4">From idea to launch</p>
-                        <h2 class="section-heading">What I can do for you.</h2>
-                    </div>
-                    <a href="services.html" class="btn btn-quiet btn-sm shrink-0"
-                        >All services
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M7 7h10v10" />
-                            <path d="M7 17 17 7" /></svg
-                    ></a>
-                </div>
+                  <h3>Kenil Fintech</h3>
+                  <p>Corporate</p>
+                </div><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+            </a></article>
+          <article class="work" data-cat="Business" data-q="aagam company aagamcompany.com"><a href="https://www.aagamcompany.com" target="_blank" rel="noopener noreferrer" aria-label="Open Aagam Company (new tab)">
+              <div class="bf">
+                <div class="bf-bar"><i></i><i></i><i></i><span>aagamcompany.com</span></div>
+                <div class="bf-shot"><img src="../new/img/aagamcompany.webp" alt="Aagam Company website screenshot" loading="lazy"></div>
+              </div>
+              <div class="work-t">
                 <div>
-                    <div class="service-row">
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="24"
-                            height="24"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.4"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="m18 16 4-4-4-4" />
-                            <path d="m6 8-4 4 4 4" />
-                            <path d="m14.5 4-5 16" />
-                        </svg>
-                        <h3 class="svc-title">Website Design &amp; Development</h3>
-                        <p class="svc-desc">
-                            Thoughtful websites that bring your brand to life, with clean layouts and an intuitive
-                            experience.
-                        </p>
-                        
-                    </div>
-                    <div class="service-row">
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="24"
-                            height="24"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.4"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <rect width="18" height="18" x="3" y="3" rx="2" />
-                            <path d="M3 9h18" />
-                            <path d="M9 21V9" />
-                        </svg>
-                        <h3 class="svc-title">WordPress Website Development</h3>
-                        <p class="svc-desc">
-                            Flexible, easy-to-manage WordPress websites built around your business needs.
-                        </p>
-                    </div>
-                    <div class="service-row">
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="24"
-                            height="24"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.4"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path
-                                d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z"
-                            />
-                        </svg>
-                        <h3 class="svc-title">Elementor Website Design</h3>
-                        <p class="svc-desc">
-                            Bespoke Elementor and Elementor Pro designs, carefully crafted down to the last detail.
-                        </p>
-                    </div>
-                </div>
-            </section>
-            <section class="page-width reasons">
-                <p class="eyebrow mb-6">Why work with me</p>
-                <div class="reasons-grid">
-                    <p class="reason">
-                        <svg
-                            class="ic reason-ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="20"
-                            height="20"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M20 6 9 17l-5-5" /></svg
-                        >8+ Years of Experience
-                    </p>
-                    <p class="reason">
-                        <svg
-                            class="ic reason-ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="20"
-                            height="20"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M20 6 9 17l-5-5" /></svg
-                        >Strong WordPress &amp; Elementor Expertise
-                    </p>
-                    <p class="reason">
-                        <svg
-                            class="ic reason-ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="20"
-                            height="20"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M20 6 9 17l-5-5" /></svg
-                        >Clean and Responsive Designs
-                    </p>
-                    <p class="reason">
-                        <svg
-                            class="ic reason-ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="20"
-                            height="20"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M20 6 9 17l-5-5" /></svg
-                        >E-commerce Development Experience
-                    </p>
-                    <p class="reason">
-                        <svg
-                            class="ic reason-ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="20"
-                            height="20"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M20 6 9 17l-5-5" /></svg
-                        >Attention to Detail
-                    </p>
-                    <p class="reason">
-                        <svg
-                            class="ic reason-ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="20"
-                            height="20"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M20 6 9 17l-5-5" /></svg
-                        >Focus on User Experience
-                    </p>
-                </div>
-            </section>
-            <section class="cta-band">
-                <div class="page-width band-in">
-                    <div>
-                        <p class="eyebrow mb-5">Let's create something great</p>
-                        <h2 class="section-heading">
-                            Have a project in mind?<br />Let's make it happen<span class="text-primary">.</span>
-                        </h2>
-                    </div>
-                    <a href="contact.html" class="btn btn-lime btn-portfolio"
-                        >Let's Talk
-                        <svg
-                            class="ic"
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <path d="M7 7h10v10" />
-                            <path d="M7 17 17 7" /></svg
-                    ></a>
-                </div>
-            </section>
-        </main>
-        <footer class="footer page-width">
-            <div class="foot-row">
+                  <h3>Aagam Company</h3>
+                  <p>Business</p>
+                </div><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+            </a></article>
+          <article class="work" data-cat="Corporate" data-q="pivot management pivotmgmt.com"><a href="https://www.pivotmgmt.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Pivot Management (new tab)">
+              <div class="bf">
+                <div class="bf-bar"><i></i><i></i><i></i><span>pivotmgmt.com</span></div>
+                <div class="bf-shot"><img src="../new/img/pivotmgmt.webp" alt="Pivot Management website screenshot" loading="lazy"></div>
+              </div>
+              <div class="work-t">
                 <div>
-                    <a href="index.html" class="wordmark">Sandhya Mishra<span class="text-primary">.</span></a>
-                    <p class="foot-sub">Web Designer &amp; WordPress Developer</p>
-                </div>
-                <nav aria-label="Footer navigation" class="foot-nav">
-                    <a href="about.html" class="foot-link">About</a><a href="skills.html" class="foot-link">Skills</a
-                    ><a href="projects.html" class="foot-link">Projects</a
-                    ><a href="services.html" class="foot-link">Services</a
-                    ><a href="contact.html" class="foot-link">Contact</a>
-                </nav>
-                <button class="btn btn-circle btn-icon" id="toTop" aria-label="Back to top" title="Back to top">
-                    <svg
-                        class="ic"
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                        <path d="m5 12 7-7 7 7" />
-                        <path d="M12 19V5" />
-                    </svg>
-                </button>
-            </div>
-            <div class="foot-bot">
-                <span>© <span id="yr">2026</span> Sandhya Mishra. All rights reserved.</span
-                ><span>Designed with intention. Built with care.</span>
-            </div>
-        </footer>
-        <script src="script.js"></script>
-    </body>
+                  <h3>Pivot Management</h3>
+                  <p>Corporate</p>
+                </div><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+            </a></article>
+          <article class="work" data-cat="Corporate" data-q="krai solutions kraisolutions.com"><a href="https://kraisolutions.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Krai Solutions (new tab)">
+              <div class="bf">
+                <div class="bf-bar"><i></i><i></i><i></i><span>kraisolutions.com</span></div>
+                <div class="bf-shot"><img src="../new/img/kraisolutions.webp" alt="Krai Solutions website screenshot" loading="lazy"></div>
+              </div>
+              <div class="work-t">
+                <div>
+                  <h3>Krai Solutions</h3>
+                  <p>Corporate</p>
+                </div><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+            </a></article>
+          <article class="work" data-cat="Corporate" data-q="radtech technologies radtechtechnologies.com"><a href="https://www.radtechtechnologies.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Radtech Technologies (new tab)">
+              <div class="bf">
+                <div class="bf-bar"><i></i><i></i><i></i><span>radtechtechnologies.com</span></div>
+                <div class="bf-shot"><img src="../new/img/radtech.webp" alt="Radtech Technologies website screenshot" loading="lazy"></div>
+              </div>
+              <div class="work-t">
+                <div>
+                  <h3>Radtech Technologies</h3>
+                  <p>Corporate</p>
+                </div><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+            </a></article>
+          <article class="work" data-cat="Educational" data-q="aayam institute aayaminstitute.com"><a href="https://www.aayaminstitute.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Aayam Institute (new tab)">
+              <div class="bf">
+                <div class="bf-bar"><i></i><i></i><i></i><span>aayaminstitute.com</span></div>
+                <div class="bf-shot"><img src="../new/img/aayaminstitute.webp" alt="Aayam Institute website screenshot" loading="lazy"></div>
+              </div>
+              <div class="work-t">
+                <div>
+                  <h3>Aayam Institute</h3>
+                  <p>Educational</p>
+                </div><svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+            </a></article>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap two">
+          <div>
+            <h2>What a hiring manager gets</h2>
+          </div>
+          <ul class="tick">
+            <li><b>Design and build in one person.</b> Layout, responsive CSS, theme customization and launch handled end to end.</li>
+            <li><b>E-commerce experience.</b> WooCommerce product pages, cart and checkout customization, payment gateway integration.</li>
+            <li><b>SEO-ready handover.</b> Titles, meta descriptions, heading structure, alt text, URLs and internal links set before delivery.</li>
+            <li><b>Maintenance mindset.</b> Speed optimization, migrations and ongoing site care.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="wrap sec">
+        <div class="sec-h">
+          <div>
+            <h2>Toolkit</h2>
+          </div><a class="btn btn-line btn-sm" href="skills.html">Full skills <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+        </div>
+        <div class="kit">
+          <div>
+            <h3>Frontend</h3>
+            <ul class="chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Responsive design</li>
+              <li>Basic JavaScript</li>
+              <li>UI layout</li>
+            </ul>
+          </div>
+          <div>
+            <h3>WordPress</h3>
+            <ul class="chips">
+              <li>Elementor Pro</li>
+              <li>Theme customization</li>
+              <li>Plugins</li>
+              <li>Custom CSS &amp; PHP</li>
+            </ul>
+          </div>
+          <div>
+            <h3>E-commerce</h3>
+            <ul class="chips">
+              <li>WooCommerce</li>
+              <li>Product pages</li>
+              <li>Checkout</li>
+              <li>Payment gateways</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="wrap sec abt">
+        <div>
+          <h2>Currently at Neel Networks</h2>
+        </div>
+        <div>
+          <p class="lead">I design, develop and customize websites for client projects, using WordPress, Elementor, WooCommerce, HTML and CSS.</p><a class="btn btn-line" href="about.html">Read my story <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+        </div>
+      </section>
+      <section class="cta">
+        <div class="wrap cta-in">
+          <h2>Looking for a Skilled Web Designer & WordPress Developer?</h2>
+          <p>With 8+ years of experience in web design, WordPress development, e-commerce and On-Page SEO, I'm ready to bring my skills and experience to a new team.</p><a class="btn btn-coral" href="contact.html">Download My Resume <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg></a>
+        </div>
+      </section>
+    </main>
+    <footer class="ft">
+      <div class="wrap ft-in">
+        <div><a class="logo" href="index.html"><span class="mark">SM</span>Sandhya Mishra</a>
+          <p>Web Designer &amp; WordPress Developer · 8+ years</p>
+        </div>
+        <nav class="ft-nav" aria-label="Footer"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Work</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+        <button class="totop" id="toTop" aria-label="Back to top">↑</button>
+      </div>
+      <div class="wrap ft-bot"><span>© <span id="yr">2026</span> Sandhya Mishra</span><span>Portfolio 2.0</span></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>
